@@ -1,1 +1,1 @@
-Welcome to the chaoss-slack-bot wiki!
+Welcome to The CHAOSS Slack Bot Wiki Documentation
