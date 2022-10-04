@@ -1,6 +1,6 @@
-# Home
 # Table Of Contents
-## [Basic Information](https://github.com/chaoss/chaoss-slack-bot/wiki/What-is-CHAOSS-Slack-Bot%3F) 
+## [Home](https://github.com/chaoss/chaoss-slack-bot/wiki)
+## [Basic Information](https://github.com/chaoss/chaoss-slack-bot/wiki/Basic-Information) 
 ## [Bot Token Scopes](https://github.com/chaoss/chaoss-slack-bot/wiki/Bot-Token-Scopes-&-Event-Subscriptions)
 ## [Event Subscriptions](https://github.com/chaoss/chaoss-slack-bot/wiki/Bot-Token-Scopes-&-Event-Subscriptions) 
 ## [Getting Started With Bolt for JavaScript](https://github.com/chaoss/chaoss-slack-bot/wiki/Getting-Started-With-Bolt-for-JavaScript)
