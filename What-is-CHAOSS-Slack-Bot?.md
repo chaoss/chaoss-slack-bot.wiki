@@ -1,6 +1,3 @@
-## What is CHAOSS Slack Bot?
-Chaoss Slack bot is a Slack app that welcomes newcomers to the CHAOSS Slack community. It was built using [Bolt for JavaScript](https://github.com/SlackAPI/bolt-js) framework.
-
 ## Basic Information
 ### Bot Functions
 * When a user joins the team, sends a message in a predefined channel asking them to introduce themselves.
