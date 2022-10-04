@@ -1,5 +1,5 @@
+# Home
 # Table Of Contents
-## [What is CHAOSS Slack Bot?](https://github.com/chaoss/chaoss-slack-bot/wiki/What-is-CHAOSS-Slack-Bot%3F)
 ## [Basic Information](https://github.com/chaoss/chaoss-slack-bot/wiki/What-is-CHAOSS-Slack-Bot%3F) 
 ## [Bot Token Scopes](https://github.com/chaoss/chaoss-slack-bot/wiki/Bot-Token-Scopes-&-Event-Subscriptions)
 ## [Event Subscriptions](https://github.com/chaoss/chaoss-slack-bot/wiki/Bot-Token-Scopes-&-Event-Subscriptions) 
